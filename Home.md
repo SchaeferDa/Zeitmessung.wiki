@@ -5,6 +5,8 @@
 
 Dieses Projekt wurde von der gymnasialen Oberstufe des [BKT Lüdenscheid](http://www.bkt-luedenscheid.de) in Kooperation mit dem Unternehmen [di-soric GmbH & Co. KG](https://www.di-soric.com) initiert und wurde von [Christian Koch](https://github.com/KochChristian), Sebastian Schaffring und [Daniel Schäfer](https://github.com/schaeferservices) umgesetzt.
 
+Kontakt: [daniel.schaefer.gost61@schueler.bkt-luedenscheid.de](mailto:daniel.schaefer.gost61@schueler.bkt-luedenscheid.de)
+
 ## Projektziel
 
 ### Grundsätzliche Idee
@@ -131,11 +133,11 @@ Einstellung für die Auslösezeit des Tasters, nachdem der Reset auslöst:
 
 1. Sensoren und Reflektoren jeweils gegenüber aufstellen.
 2. Anschließen der beiden Sensoren an die Steuereinheit mithilfe der beiden Kabel.
-3. Anschließen der 12V Stromversorgung mihilfe des beiliegenden Netzteils.
+3. Anschließen der 12V Stromversorgung mithilfe des beiliegenden Netzteils.
 
 ### Bedienung
 
-1. Sensorüberprüfung (Hinweise auf dem Display befolgen.)
+1. Sensorüberprüfung (Hinweise auf dem Display befolgen).
 2. Starten der Messung durch Auslösen des ersten Sensors.
 3. Stoppen der Messung durch Auslösen des zweiten Sensors.
 
